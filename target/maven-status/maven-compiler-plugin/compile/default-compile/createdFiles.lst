@@ -1,0 +1,6 @@
+com\queuify\repository\AppointmentRepository.class
+com\queuify\model\Appointment.class
+com\queuify\controller\QueueController.class
+com\queuify\model\Appointment$AppointmentBuilder.class
+com\queuify\model\Appointment$Status.class
+com\queuify\QueuifyApplication.class

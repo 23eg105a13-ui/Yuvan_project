@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+groq
+scikit-learn
+pandas
+numpy
+requests
+pydantic
+python-dotenv
